@@ -3,7 +3,7 @@
     "raw_rows": 10200,
     "cleaned_rows": 10000,
     "duplicates_removed": 200,
-    "missing_values_before": 311,
+    "missing_values_before": 305,
     "missing_values_after": 0
   },
   "kpis": {

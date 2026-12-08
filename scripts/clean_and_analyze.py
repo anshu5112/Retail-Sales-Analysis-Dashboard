@@ -30,11 +30,11 @@ def discount_band(val: float) -> str:
 
 def clean_data(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     raw_rows = len(df)
-    missing_before = int(df.isna().sum().sum())
 
     # 1. Remove exact duplicates
     df = df.drop_duplicates().copy()
     duplicates_removed = raw_rows - len(df)
+    missing_before = int(df.isna().sum().sum())
 
     # 2. Standardize mixed date formats
     df["Order Date"] = pd.to_datetime(df["Order Date"], format="mixed", errors="coerce")

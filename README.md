@@ -56,7 +56,7 @@ When `scripts/clean_and_analyze.py` runs on `data/raw/superstore_raw.csv`:
 4. **Feature Engineering:** Adds `Order Year`, `Order Month`, `Order Quarter`, `Ship Days`, `Profit Margin %`, and `Discount Level` (`0%`, `1% - 20%`, `21% - 40%`, `41%+`).
 
 **Verified Run Results (`data/cleaned/kpi_summary.json`):**
-- **Orders:** `10,000` (`200` duplicates removed, `311 → 0` missing values)
+- **Orders:** `10,000` (`200` duplicates removed, `305 → 0` missing values across the unique orders)
 - **Total Sales:** `$7,502,678.77`
 - **Total Profit:** `$803,680.38` (`10.71%` profit margin)
 - **Average Discount:** `12.59%` (`2,422` loss-making orders)
