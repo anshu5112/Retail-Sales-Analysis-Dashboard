@@ -1,0 +1,17 @@
+{
+  "audit": {
+    "raw_rows": 10200,
+    "cleaned_rows": 10000,
+    "duplicates_removed": 200,
+    "missing_values_before": 311,
+    "missing_values_after": 0
+  },
+  "kpis": {
+    "total_orders": 10000,
+    "total_sales": 7502678.77,
+    "total_profit": 803680.38,
+    "profit_margin_pct": 10.71,
+    "avg_discount_pct": 12.59,
+    "loss_making_orders": 2422
+  }
+}

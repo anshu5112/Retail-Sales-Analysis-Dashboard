@@ -1,0 +1,28 @@
+// Core KPI Measures for Power BI Desktop (Table: superstore_cleaned)
+
+Total Sales =
+SUM(superstore_cleaned[Sales])
+
+Total Profit =
+SUM(superstore_cleaned[Profit])
+
+Profit Margin % =
+DIVIDE([Total Profit], [Total Sales], 0)
+
+Total Orders =
+DISTINCTCOUNT(superstore_cleaned[Order ID])
+
+Total Quantity =
+SUM(superstore_cleaned[Quantity])
+
+Average Discount % =
+AVERAGE(superstore_cleaned[Discount])
+
+Loss Making Orders =
+CALCULATE(
+    DISTINCTCOUNT(superstore_cleaned[Order ID]),
+    superstore_cleaned[Profit] < 0
+)
+
+Average Ship Days =
+AVERAGE(superstore_cleaned[Ship Days])
