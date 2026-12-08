@@ -2,6 +2,8 @@
 
 **Tech Stack:** Python · Pandas · Matplotlib · Streamlit · Power BI
 
+**Live demo:** [retail-sales-analysis-dashboard.streamlit.app](https://retail-sales-analysis-dashboard-i3fmgajris7yrixybvxyik.streamlit.app/)
+
 An end-to-end retail sales analytics pipeline and interactive dashboard built on a ~10,000-order Superstore dataset. The project is structured so a reviewer can trace every step from messy raw data to business insights, static charts, an interactive web dashboard, and a Power BI reporting layer.
 
 ---
