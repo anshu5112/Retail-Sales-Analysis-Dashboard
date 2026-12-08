@@ -1,7 +1,9 @@
-// Power Query M script to load the cleaned Superstore dataset in Power BI Desktop
+// Power Query M script to load the cleaned Superstore dataset in Power BI Desktop.
+// Replace <PATH_TO_REPO> with your local clone path (or bind to a Power BI Parameter).
 let
+    CsvFilePath = "<PATH_TO_REPO>\data\cleaned\superstore_cleaned.csv",
     Source = Csv.Document(
-        File.Contents("C:\Users\AbhishekSingh\Documents\project\retail-sales-analysis-dashboard\data\cleaned\superstore_cleaned.csv"),
+        File.Contents(CsvFilePath),
         [Delimiter=",", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.None]
     ),
     PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
